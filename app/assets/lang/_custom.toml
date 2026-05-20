@@ -1,0 +1,20 @@
+# Custom Language File for Launcher Customizer
+
+[ejs.app]
+title = "CounterCraft"
+
+[ejs.landing]
+mediaGitHubURL = "#"
+mediaXURL = "#"
+mediaInstagramURL = "#"
+mediaYouTubeURL = "#"
+mediaDiscordURL = "#"
+
+[ejs.settings]
+sourceGithubLink = "#"
+supportLink = "#"
+
+[ejs.welcome]
+welcomeHeader = "WELCOME TO COUNTERCRAFT"
+welcomeDescription = "CounterCraft — FPS/CS-сборка Minecraft со стволами, гранатами и режимом матчей. Жми Play и присоединяйся к серверу."
+welcomeDescCTA = "Жми Play, чтобы начать."
